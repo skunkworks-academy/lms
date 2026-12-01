@@ -74,7 +74,7 @@
     "path-parse": "^1.0.7",
     "path-scurry": "^1.11.1",
     "picocolors": "^1.1.0",
-    "picomatch": "^2.3.1",
+    "picomatch": "^4.0.7",
     "pify": "^2.3.0",
     "pirates": "^4.0.6",
     "postcss": "^8.4.47",
