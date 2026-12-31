@@ -45,7 +45,7 @@
     "fill-range": "^7.1.1",
     "foreground-child": "^3.3.0",
     "function-bind": "^1.1.2",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "glob-parent": "^6.0.2",
     "hasown": "^2.0.2",
     "is-binary-path": "^2.1.0",
